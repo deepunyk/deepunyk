@@ -14,9 +14,12 @@ experiments here.
 
 ## Projects
 
+- [runway](https://github.com/deepunyk/runway): a browser startup strategy game. Take one founder from a bedroom to an IPO. [Play it](https://deepunyk.github.io/runway/).
 - [slack-sim](https://github.com/deepunyk/slack-sim): simulate signed Slack events locally, with no workspace or tunnel.
 - [async-context-store](https://github.com/deepunyk/async-context-store): typed, isolated async context for Node.js, built on AsyncLocalStorage.
-- [afterthought](https://github.com/deepunyk/afterthought): a Tauri/Rust desktop app that watches the screenshot folder, reads captures with a vision model, and turns the important ones into tasks with reminders.
+- [afterthought](https://github.com/deepunyk/afterthought): a Tauri/Rust desktop app that watches the screenshot folder, reads captures with a vision model, and turns the important ones into tasks with reminders. [Download](https://github.com/deepunyk/afterthought/releases/latest).
+
+More on the [projects page](https://www.deepaknayak.online/projects).
 
 ## Upstream contributions
 
