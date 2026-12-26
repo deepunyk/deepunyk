@@ -1,8 +1,8 @@
-I lead backend engineering at [ClearFeed](https://clearfeed.ai), a support desk that works inside the tools people already chat on, like Slack, Teams and WhatsApp. I'm based in Bengaluru.
+I like building products from nothing. I joined [ClearFeed](https://clearfeed.ai) in 2021 as the first engineer, built the backend from scratch, and have since worked on most of the product: integrations, AI agents, new channels like WhatsApp and Teams, and the UI when it needs it. I now lead engineering work across a [team of 15+ people](https://www.deepaknayak.online/work/leading-the-team), based in Bengaluru.
 
-I joined in 2021 as the first engineer and built the backend from scratch. It now takes in over 10 million events a day, and the [engineering team](https://www.deepaknayak.online/work/leading-the-team) is 15+ people.
+With coding agents I can take on a lot more of a product myself. Lately that meant a new messaging channel, built end to end, UI included.
 
-A lot of my work is dealing with other platforms, where events come late, come twice, or don't come at all. Day to day I pick up whatever is most urgent or most unclear. That could be AI agents, a slow query or build tooling.
+ClearFeed is a support desk that works inside the tools people already chat on, like Slack, Teams and WhatsApp. It takes in over 10 million events a day.
 
 Most of my work is in ClearFeed's private repos, under [deepaknyk](https://github.com/deepaknyk). The public ones are here.
 
