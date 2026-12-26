@@ -1,6 +1,6 @@
-I like building products from nothing. I joined [ClearFeed](https://clearfeed.ai) in 2021 as the first engineer, built the backend from scratch, and have since worked on most of the product: integrations, AI agents, new channels like WhatsApp and Teams, and the UI when it needs it. I now lead engineering work across a [team of 15+ people](https://www.deepaknayak.online/work/leading-the-team), based in Bengaluru.
+I like building products from nothing. I joined [ClearFeed](https://clearfeed.ai) in 2021 as the first engineer, built the backend from scratch, and have since worked on most of the product: integrations, AI agents, new channels like WhatsApp and Teams, and some of the UI. I now lead engineering work across a [team of 15+ people](https://www.deepaknayak.online/work/leading-the-team), based in Bengaluru.
 
-With coding agents I can take on a lot more of a product myself. Lately that meant a new messaging channel, built end to end, UI included.
+With coding agents I can now build most things end to end. Recently I built a whole new messaging channel for ClearFeed that way.
 
 ClearFeed is a support desk that works inside the tools people already chat on, like Slack, Teams and WhatsApp. It takes in over 10 million events a day.
 
