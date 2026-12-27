@@ -19,6 +19,9 @@ Most of my work is in ClearFeed's private repos, under [deepaknyk](https://githu
 - [slackapi/slack-github-action#666](https://github.com/slackapi/slack-github-action/pull/666): log the reason a request failed when errors are not fatal.
 - [CopilotKit/CopilotKit#7537](https://github.com/CopilotKit/CopilotKit/pull/7537): keep state keys declared in the agent config in LangGraph state snapshots (my commit, merged through a maintainer's PR).
 - [TanStack/ai#2642](https://github.com/TanStack/ai/pull/2642): support async `outputSchema` validation on server tools.
+- [TanStack/ai#2674](https://github.com/TanStack/ai/pull/2674): send an image returned by a tool to Ollama once instead of twice.
+- [punkpeye/fastmcp#749](https://github.com/punkpeye/fastmcp/pull/749): stop OAuth clients from dropping their registration when the upstream provider rejects the proxy's own credentials.
+- [honojs/middleware#2412](https://github.com/honojs/middleware/pull/2412): keep a resumed MCP stream open when the old connection closes late.
 - [phasespace-labs/palinode#94](https://github.com/phasespace-labs/palinode/pull/94): fix the test suite on native Windows.
 - [bogdancolceriu/ansible-rehearse#8](https://github.com/bogdancolceriu/ansible-rehearse/pull/8): add a Fedora 44 distro profile.
 
