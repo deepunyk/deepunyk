@@ -21,8 +21,10 @@ Most of my work is in ClearFeed's private repos, under [deepaknyk](https://githu
 - [TanStack/ai#2642](https://github.com/TanStack/ai/pull/2642): support async `outputSchema` validation on server tools.
 - [TanStack/ai#2674](https://github.com/TanStack/ai/pull/2674): send an image returned by a tool to Ollama once instead of twice.
 - [TanStack/ai#2691](https://github.com/TanStack/ai/pull/2691): send a model's thinking back to Ollama after a tool call.
+- [TanStack/ai#2694](https://github.com/TanStack/ai/pull/2694): keep canceled and timed-out OpenRouter requests from hanging after Node collects garbage.
 - [punkpeye/fastmcp#749](https://github.com/punkpeye/fastmcp/pull/749): stop OAuth clients from dropping their registration when the upstream provider rejects the proxy's own credentials.
 - [honojs/middleware#2412](https://github.com/honojs/middleware/pull/2412): keep a resumed MCP stream open when the old connection closes late.
+- [taskforcesh/bullmq#5421](https://github.com/taskforcesh/bullmq/pull/5421): keep flow jobs without options in the same trace as the rest of the flow.
 - [phasespace-labs/palinode#94](https://github.com/phasespace-labs/palinode/pull/94): fix the test suite on native Windows.
 - [bogdancolceriu/ansible-rehearse#8](https://github.com/bogdancolceriu/ansible-rehearse/pull/8): add a Fedora 44 distro profile.
 
