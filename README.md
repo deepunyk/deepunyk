@@ -13,23 +13,17 @@ Most of my work is in ClearFeed's private repos, under [deepaknyk](https://githu
 - [slack-sim](https://github.com/deepunyk/slack-sim): fires signed Slack events at a local app, so a bot can be tested without a workspace or a tunnel.
 - [async-context-store](https://github.com/deepunyk/async-context-store): typed async context in Node.js, built on AsyncLocalStorage. I needed it for [logging](https://www.deepaknayak.online/blog/business-context-logging-with-async-hooks).
 
-## Upstream contributions
+## Open source
 
-- [slackapi/node-slack-sdk#2693](https://github.com/slackapi/node-slack-sdk/pull/2693): add the optional `action_id` to the `WorkflowButton` type.
-- [slackapi/slack-github-action#666](https://github.com/slackapi/slack-github-action/pull/666): log the reason a request failed when errors are not fatal.
-- [CopilotKit/CopilotKit#7537](https://github.com/CopilotKit/CopilotKit/pull/7537): keep state keys declared in the agent config in LangGraph state snapshots (my commit, merged through a maintainer's PR).
-- [TanStack/ai#2642](https://github.com/TanStack/ai/pull/2642): support async `outputSchema` validation on server tools.
-- [TanStack/ai#2674](https://github.com/TanStack/ai/pull/2674): send an image returned by a tool to Ollama once instead of twice.
-- [TanStack/ai#2691](https://github.com/TanStack/ai/pull/2691): send a model's thinking back to Ollama after a tool call.
+I also contribute to open source projects I use. So far I have 15 merged fixes across 10 projects, including TanStack AI, FastMCP, Hono, BullMQ and Slack's SDKs. A few of them:
+
 - [TanStack/ai#2694](https://github.com/TanStack/ai/pull/2694): keep canceled and timed-out OpenRouter requests from hanging after Node collects garbage.
-- [TanStack/ai#2716](https://github.com/TanStack/ai/pull/2716): end the text message when Gemini writes text and then calls a tool.
-- [punkpeye/fastmcp#749](https://github.com/punkpeye/fastmcp/pull/749): stop OAuth clients from dropping their registration when the upstream provider rejects the proxy's own credentials.
 - [punkpeye/fastmcp#775](https://github.com/punkpeye/fastmcp/pull/775): keep users signed in when the host of a client's metadata document is down for a moment.
 - [honojs/middleware#2412](https://github.com/honojs/middleware/pull/2412): keep a resumed MCP stream open when the old connection closes late.
 - [taskforcesh/bullmq#5421](https://github.com/taskforcesh/bullmq/pull/5421): keep flow jobs without options in the same trace as the rest of the flow.
-- [timgit/pg-boss#1088](https://github.com/timgit/pg-boss/pull/1088): run a retry with no delay at once on queues that use LISTEN/NOTIFY.
-- [phasespace-labs/palinode#94](https://github.com/phasespace-labs/palinode/pull/94): fix the test suite on native Windows.
-- [bogdancolceriu/ansible-rehearse#8](https://github.com/bogdancolceriu/ansible-rehearse/pull/8): add a Fedora 44 distro profile.
+- [slackapi/slack-github-action#666](https://github.com/slackapi/slack-github-action/pull/666): log the reason a request failed when errors are not fatal.
+
+The full list is on [my projects page](https://www.deepaknayak.online/projects).
 
 ## Writing
 
